@@ -5,6 +5,20 @@
 Software & Systems Engineer with a proven track record of building reliable software, scalable infrastructure, and intelligent systems.
 I design and build full-stack products, cloud-native systems, AI-powered workflows, and automation solutions with a strong interest in **distributed systems, cloud infrastructure, DevOps, cybersecurity, and AI integration**.
 
+## Technical Range
+
+| Area | Tools & Systems |
+|---|---|
+| **Languages** | JavaScript, TypeScript, Python, Go, PHP, Java, C++, Swift, Kotlin, Dart |
+| **Frontend & Product Engineering** | React, Next.js, Vue, Inertia.js, Vite, Tailwind CSS, dashboards, admin systems, product flows |
+| **Backend & Systems** | Laravel, FastAPI, Django, Go, Node.js, NestJS, REST APIs, authentication, webhooks, integrations, business logic |
+| **Mobile** | Flutter, Dart, Swift, Kotlin |
+| **Data & Storage** | PostgreSQL, MySQL, MongoDB, Prisma, Supabase, Redis, pandas, NumPy |
+| **Distributed & Async Systems** | Queues, background jobs, event-driven workflows, concurrency, ACID transactions, audit trails, reconciliation |
+| **Cloud & Infrastructure** | AWS, Google Cloud, DigitalOcean, Docker, Kubernetes, Docker Swarm, Terraform, Nginx, Linux |
+| **Delivery & Operations** | GitHub Actions, Vercel, Cloudflare, CI/CD, containerization, infrastructure automation, Sentry |
+| **Developer Tooling** | Git, GitHub, VS Code, Postman |
+| **Product Domains** | Fintech, payments, regulated investment, multi-tenant SaaS, blockchain ticketing, streaming, event commerce, operations software |
 
 ## What I build
 
